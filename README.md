@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/best-maze-game-20261212-1200/fadliferdian28/best-maze-game-20261212/reward.svg)](https://make.fun/c/best-maze-game-20261212-1200)
 
 A lantern-lit maze game built for the [make.fun](https://make.fun) "best maze
-game" competition: [make.fun/c/best-maze-game-20261212-1200](https://make.fun/c/best-maze-game-20261212-1200).
+game" competition: [make.fun/c/best-maze-game-20261212-1200](https://make.fun/c/best-maze-game-20261212-1200)
+([bounty page](https://make.fun/bounty/best-maze-game-20261212-1200)).
 
 Five flooded depths — Mossgate, Ember Hollow, the Violet Deep, Frostvein, and
 the Heart of the Dark. Each depth is a fresh procedural maze hiding three
